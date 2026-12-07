@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Full Stack Web Developer" />
+</div>
+
+<br/>
+
 # Hi, I'm Fardina Absar 👋
 
 ### Full-Stack Web Developer | JavaScript | React | Next.js | Node.js
